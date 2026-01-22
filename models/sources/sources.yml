@@ -1,0 +1,11 @@
+version: 2
+sources:
+- name: staging
+  schema: staging
+  tables:
+  - name: CRO_Final_Tool_with_Translation
+    identifier: CRO_Final_Tool_with_Translation
+    description: ''
+  - name: MT_Training_Feedback__2024_25_
+    identifier: MT_Training_Feedback__2024_25_
+    description: ''
